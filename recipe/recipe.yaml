@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-cncf-kubernetes
-  version: "11.1.0"
+  version: "12.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_cncf_kubernetes-${{ version }}.tar.gz
-  sha256: 104e7074d801f5e94984c2a54be167541148088a19543ca6d15504439d9b70e2
+  sha256: a62dd2b1ed1878fdff2277060f08c68015ea9a46cd5519975cc7eee0cd019b42
 
 build:
   noarch: python
